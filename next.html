@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head><title>Main Page</title></head>
+<link rel="stylesheet" href="next.css">
+<body>
+    <div class="navbar">
+        <a class="home" href="#">
+            <img src="home.png" class="icon" alt="home">
+            Home
+          </a>
+          
+          <a class="rzeszow" href="#">
+            <img src="rz.png" class="icon" alt="rzeszow">
+            Life Rzeszow
+          </a>
+          
+          </a>
+        <<a class="place" href="#">
+            <img src="place.png" class="icon" alt="place">
+            Place
+          </a>
+          <a class="bus" href="#">
+            <img src="bus.png" class="icon" alt="bus">
+            Bus Schedules
+          </a>
+      
+
+          </a>
+          <a class="goverment" href="#">
+            <img src="gov.png" class="icon" alt="gov">
+            Goverment Services
+          </a>
+          <a class="work" href="#">
+            <img src="work.png" class="icon" alt="work">
+            Work
+          </a>
+
+    </div>
+    <script>
+      window.onscroll = function() {myFunction()};
+
+function myFunction() {
+  var winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+  var height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+  var scrolled = (winScroll / height) * 100;
+  document.getElementById("myBar").style.width = scrolled + "%";
+}
+    </script>
+
+  
+  </body>
+</html>
